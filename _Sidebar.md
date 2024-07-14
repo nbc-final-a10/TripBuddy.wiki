@@ -1,5 +1,5 @@
-## Main Pages
-### [Home](Home)
+## Our Projects
+### [Readme](Readme)
 
 ## Documentation
 ### [Conventions](Conventions)
@@ -11,3 +11,7 @@
 ### [Figma](Figma)
 ### [Notion](Notion)
 ### [Supabase](Supabase)
+
+## Meeting notes
+### [24-07-14](24-07-14)
+### [24-07-15](24-07-15)
