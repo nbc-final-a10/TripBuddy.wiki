@@ -1,20 +1,20 @@
-## Our Projects
+## 우리의 프로젝트
 ### [Readme](Readme)
 
-## Documentation
-- ### Conveintions
+## 문서
+- ### 컨벤션
   - #### [Issues Conventions](Issues-Conventions)
   - #### [Commit Conventions](commit-Conventions)
 ### [API Documentation](API-Documentation)
 ### [Supabase DB tables](Supabase-DB-tables)
 
-## Collaboration tools
+## 협업툴
 - ### [🔗Slack](Slack)
 - ### [🔗Figma](Figma)
 - ### [🔗Notion](https://naver.com)
 - ### [🔗Supabase](https://supabase.com/dashboard/project/pedixhwyfardtsanotrp)
 
-## Meeting notes
+## 회의록
 <details>
   <summary>눌러서 확인하기</summary>
 
