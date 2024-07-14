@@ -1,3 +1,3 @@
 [Home](Home)
-[프로젝트 S.A.](프로젝트 S.A.)
+[S.A.](S.A.)
 [Conventions](Conventions)
