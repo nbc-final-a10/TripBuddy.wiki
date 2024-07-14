@@ -2,7 +2,9 @@
 ### [Readme](Readme)
 
 ## Documentation
-### [Conventions](Conventions)
+### Conveintions
+#### [Issues Conventions](Issues-Conventions)
+#### [Commit Conventions](commit-Conventions)
 ### [API Documentation](API-Documentation)
 ### [Supabase DB tables](Supabase-DB-tables)
 
