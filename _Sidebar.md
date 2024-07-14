@@ -13,5 +13,10 @@
 ### [Supabase](Supabase)
 
 ## Meeting notes
+<details>
+  <summary>Click to expand</summary>
+
 ### [24-07-14](24-07-14)
 ### [24-07-15](24-07-15)
+
+</details>
