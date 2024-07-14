@@ -12,7 +12,7 @@
 - ### [🔗Slack](Slack)
 - ### [🔗Figma](Figma)
 - ### [🔗Notion](https://naver.com)
-- ### [🔗Supabase](Supabase)
+- ### [🔗Supabase](https://supabase.com/dashboard/project/pedixhwyfardtsanotrp)
 
 ## Meeting notes
 <details>
