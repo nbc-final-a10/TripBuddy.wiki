@@ -4,7 +4,7 @@
 ## Documentation
 - [Conventions](Conventions)
 - [API Documentation](API-Documentation)
-- [Supabase Database tables](Supabase Database tables)
+- [Supabase DB tables](Supabase DB tables)
 
 ## Collaboration tools
 - [Slack](Slack)
