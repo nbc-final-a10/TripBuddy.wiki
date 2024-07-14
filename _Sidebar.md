@@ -1,11 +1,13 @@
 ## Main Pages
 - [Home](Home)
-- [Getting Started](Getting-Started)
 
 ## Documentation
-- [API Documentation](API-Documentation)
 - [Conventions](Conventions)
+- [API Documentation](API-Documentation)
+- [Supabase Database tables](Supabase Database tables)
 
-## Additional Resources
-- [FAQ](FAQ)
-- [Support](Support)
+## Collaboration tools
+- [Slack](Slack)
+- [Figma](Figma)
+- [Notion](Notion)
+- [Supabase](Supabase)
