@@ -7,10 +7,10 @@
 ### [Supabase DB tables](Supabase-DB-tables)
 
 ## Collaboration tools
-### [Slack](Slack)
-### [Figma](Figma)
-### [Notion](https://naver.com)
-### [Supabase](Supabase)
+### [🔗Slack](Slack)
+### [🔗Figma](Figma)
+### [🔗Notion](https://naver.com)
+### [🔗Supabase](Supabase)
 
 ## Meeting notes
 <details>
