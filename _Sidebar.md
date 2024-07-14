@@ -1,22 +1,33 @@
-## 📂 우리의 프로젝트
-### [📄 Readme](Readme)
+<details>
+  <summary>📂 우리의 프로젝트</summary>
 
-## 📚 문서
-### 📑 컨벤션
+## [📄 Readme](Readme)
+
+</details>
+
+<details>
+  <summary>📚 문서</summary>
+
+## 📑 컨벤션
 ### 📝 [Issues Conventions](Issues-Conventions)
 ### 📝 [Commit Conventions](Commit-Conventions)
 ### 📘 [API Documentation](API-Documentation)
 ### 📊 [Supabase DB tables](Supabase-DB-tables)
 
-## 🛠️ 협업툴
-- ### 🔗 [Slack](Slack)
-- ### 🔗 [Figma](Figma)
-- ### 🔗 [Notion](https://naver.com)
-- ### 🔗 [Supabase](https://supabase.com/dashboard/project/pedixhwyfardtsanotrp)
+</details>
 
-## 📝 회의록
 <details>
-  <summary>눌러서 확인하기</summary>
+  <summary>🛠️ 협업툴</summary>
+
+### 🔗 [Slack](Slack)
+### 🔗 [Figma](Figma)
+### 🔗 [Notion](https://naver.com)
+### 🔗 [Supabase](https://supabase.com/dashboard/project/pedixhwyfardtsanotrp)
+
+</details>
+
+<details>
+  <summary>📝 회의록</summary>
 
 ### [24-07-16](24-07-16)
 
