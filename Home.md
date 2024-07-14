@@ -1,1 +1,1 @@
-Welcome to the jangwonyoung3 wiki!
+우리의 최종 프로젝트 위키입니다!
