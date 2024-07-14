@@ -1,5 +1,5 @@
 ## Main Pages
-- [Home](Home)
+[Home](Home)
 
 ## Documentation
 - [Conventions](Conventions)
