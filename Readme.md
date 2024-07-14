@@ -1,7 +1,6 @@
 ## 프로젝트 구조
 
 ```
-```
 📦 
 ├─ .eslintrc.json
 ├─ .gitignore
