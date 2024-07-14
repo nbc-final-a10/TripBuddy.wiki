@@ -9,7 +9,7 @@
 ## Collaboration tools
 ### [Slack](Slack)
 ### [Figma](Figma)
-### [Notion](Notion)
+### [Notion](https://naver.com)
 ### [Supabase](Supabase)
 
 ## Meeting notes
