@@ -3,8 +3,8 @@
 
 ## 📚 문서
 ### 📑 컨벤션
-#### 📝 [Issues Conventions](Issues-Conventions)
-#### 📝 [Commit Conventions](Commit-Conventions)
+### 📝 [Issues Conventions](Issues-Conventions)
+### 📝 [Commit Conventions](Commit-Conventions)
 ### 📘 [API Documentation](API-Documentation)
 ### 📊 [Supabase DB tables](Supabase-DB-tables)
 
