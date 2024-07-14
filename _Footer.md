@@ -1,6 +1,6 @@
 ## 📬 Contact Us
-- 📧 Oh-Eun: [contact@example.com](mailto:contact@example.com)
-- 🐦 Kim-ByeongJun: [@example](https://twitter.com/example)
+- 📧 Oh-Eun: [GitHub](mailto:contact@example.com) [Blog]()
+- 🐦 Kim-ByeongJun: [GitHub](https://github.com/Captain-Kim) [Blog](https://infistudy.tistory.com)
 
 ## 📅 Project Timeline
 - **Start Date:** 2024-07-16
