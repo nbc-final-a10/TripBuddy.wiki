@@ -1,7 +1,8 @@
 <details>
   <summary>📂 우리의 프로젝트</summary>
 
-### [📄 Readme](Readme)
+- [📄 Readme](Readme)
+- [📄 GroundRules](GroundRules)
 
 </details>
 
