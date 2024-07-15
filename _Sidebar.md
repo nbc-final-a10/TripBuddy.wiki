@@ -26,10 +26,3 @@
 - 🔗 [Supabase](https://supabase.com/dashboard/project/pedixhwyfardtsanotrp)
 
 </details>
-
-<details>
-  <summary>📝 회의록</summary>
-
-- [24-07-16](24-07-16)
-
-</details>
